@@ -2,8 +2,10 @@
 A little project to provide the fpga design for the RHS Research LiteFury M.2 PCIe board.
 
 ## Submodules
-This project references an external iir_filter repo so a submodule has been added. After you clone this repo you must run:
+This project references an external iir_filter repo so a submodule has been added. Use these commands.
 ```
+git clone https://github.com/hdlguy/litefury_pcie.git
+cd litefury_pcie
 git submodule init
 git submodule update
 ```
